@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "129934736254",
+    "project_id": "dicodingflutterml",
+    "storage_bucket": "dicodingflutterml.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:129934736254:android:8e13999a31dcc53900512f",
+        "android_client_info": {
+          "package_name": "com.dicoding.foodrecognizer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDhwgenhFo6ulTPAw4eHaEYIYXzWJNsSo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
